@@ -2,9 +2,7 @@
 
 This dark theme pairs the Solarized palette with four Stillframe wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
 
-[![Sirocco, Abyss, Dry Dock, Orbital](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![Sirocco, Abyss, Dry Dock, Orbital](screenshots/gallery.webp)
 
 ## Install
 
